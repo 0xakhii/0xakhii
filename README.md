@@ -1,24 +1,37 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg">
-  <img alt="Omar Jamal — Systems and Full-Stack Engineer, 1337 / 42 Network" src="./assets/masthead-dark.svg" width="100%">
+  <img alt="Omar Jamal — Full-Stack and Systems Software Engineer, 1337 / 42 Network" src="./assets/masthead-dark.svg" width="100%">
 </picture>
 
 <p align="center">
   <a href="https://ojamal.tech"><code>ojamal.tech</code></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/0xakhii"><code>github.com/0xakhii</code></a>
+  <a href="https://ojamal.tech/OMAR_JAMAL_CV.pdf"><code>CV (PDF)</code></a>
   &nbsp;·&nbsp;
-  <a href="https://x.com/0xakhiii"><code>x.com/0xakhiii</code></a>
+  <a href="https://linkedin.com/in/ojamal-710-"><code>linkedin</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/0xakhiii"><code>x</code></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:ojamal710@gmail.com"><code>email</code></a>
 </p>
 
 ---
 
 ### `SYNOPSIS`
 
-Full-stack and systems engineer studying at **1337 / 42 Network** in Ben Guerir, Morocco. I work from POSIX processes and raw TCP sockets up through HTTP servers, containers, and Kubernetes — writing software built to hold up outside a lab.
+Full-stack and systems software engineer from **1337 / 42 Network**, based in **Marrakech, Morocco** (`GMT+1 · EN · AR · FR`). I build from C/C++17 kernels and WebAssembly sandboxes through Go observability, Kubernetes GitOps, and local AI tooling — focused on systems that stay reliable long after ship day.
 
-Currently focused on **C++**, **networking**, **Docker / Kubernetes**, and **Linux internals**. Daily environment: **Arch Linux**.
+Status: **Open** · Daily host: **Arch Linux**.
+
+---
+
+### `EXPERIENCE`
+
+| Role | Organization | Period | Summary |
+| :--- | :--- | :--- | :--- |
+| **IoT Engineering Intern** | **Dropolabs** · Ben Guerir, MA | `2025 — 2026` | Sole engineer building an end-to-end IoT platform for qPCR machines — edge agent to cloud backend (20+ endpoints), containers, and CI pipelines. |
+| **AI Engineering Intern** | **SMValley** · Agadir, MA | `2025` | Built a real-time multilingual (Darija / French) voice pipeline for elderly users and a decorator-based tool framework for healthcare actions. |
 
 ---
 
@@ -27,26 +40,28 @@ Currently focused on **C++**, **networking**, **Docker / Kubernetes**, and **Lin
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Vertical Systems Stack: ft_services, Inception, webserv, ft_irc, minishell, 42-cursus" src="./assets/stack-dark.svg" width="100%">
+  <img alt="Selected Systems Stack from ojamal.tech" src="./assets/stack-dark.svg" width="100%">
 </picture>
 
-| Layer | Project | Stack | Notes |
+| Layer | Project | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| `L4` | [**`ft_services`**](https://github.com/0xakhii/ft_services) | `Docker` `Kubernetes` | Containerized application deployed and orchestrated on Kubernetes. |
-| `L3` | [**`Inception`**](https://github.com/0xakhii/Inception) | `Docker` `Infra` | Multi-container infrastructure isolated end to end. |
-| `L2` | [**`webserv`**](https://github.com/simoo10/webserv) | `C++` `HTTP` | HTTP server architecture built from the socket up. |
-| `L1` | [**`ft_irc`**](https://github.com/0xakhii/ft_irc) | `C++` `Sockets` | IRC server from scratch — TCP networking, protocol framing, client state. |
-| `L0` | [**`minishell`**](https://github.com/0xakhii/minishell) | `C` `Unix` | Bash-like shell — processes, pipes, redirections, signals, environment. |
-| `BASE` | [**`42-cursus`**](https://github.com/0xakhii/42-cursus) | `C` `C++` `Unix` | Full 1337 / 42 curriculum underpinning every layer above. |
+| `L6` | **Inception-of-Context** — 100% offline local AI coding assistant (AST chunking, ChromaDB + BM25, `*.ioc.tmp` atomic patches, SHA-256 rollback) | `Python` `FastAPI` `Ollama` | [Repo](https://github.com/0xakhii/Inception-of-Context) · [Lab](https://ojamal.tech/labs/inception-of-context) |
+| `L5` | **LGTM** — Multi-language `wazero` Wasm sandbox pinned to IPFS with end-to-end Tempo traces, Loki logs, and Prometheus metrics on `kind` | `Go` `OTel` `K8s` | [Repo](https://github.com/0xakhii/LGTM) · [Lab](https://ojamal.tech/labs/lgtm) |
+| `L4` | **cloud-1 & inception-of-things** — Terraform + Ansible Vault AWS EC2 provisioning, Vagrant K3s, Traefik ingress, K3d + ArgoCD GitOps & GitLab CE | `Terraform` `K3s` `ArgoCD` | [cloud-1](https://github.com/0xakhii/cloud-1) · [IoT](https://github.com/0xakhii/inception-of-things) · [Lab](https://ojamal.tech/labs/inception-of-things) |
+| `L3` | **Pongify & ft_services** — Real-time multiplayer WebSockets backend (`ft_transcendence_v2`) + multi-service Kubernetes cluster | `Django` `Redis` `K8s` | [Pongify](https://github.com/0xakhii/ft_transcendence_v2) · [ft_services](https://github.com/0xakhii/ft_services) |
+| `L2` | **Python for Data Science** — 5 modules: packaging (`Starting`), NumPy images (`Array`), Pandas joins (`DataTable`), `OOP`, and `DOD` stats | `NumPy` `Pandas` `OpenCV` | [Repo](https://github.com/0xakhii/Python-DataScience) · [Lab](https://ojamal.tech/data-science) |
+| `L1` | **WebAssembly Systems Lab** — 5 Emscripten 4.0.9 demos: `Cub3D` DDA raycaster, `Boids` spatial-grid flocking, `so_long`, `push_swap`, `expr-calc` | `C++17` `SDL2` `Wasm` | [Cub3D](https://github.com/0xakhii/Cub3d) · [Demos](https://ojamal.tech/demos) |
+| `L0` | **minishell & ft_irc** — Native POSIX shell (`fork`/`execve`/`dup2`/signals) & non-blocking `poll()` RFC 2812 IRC server | `C` `C++98` `POSIX` | [minishell](https://github.com/0xakhii/minishell) · [ft_irc](https://github.com/0xakhii/ft_irc) |
+| `BASE` | **42-cursus & webserv** — Foundational 1337 / 42 systems projects and socket-up C++ HTTP server | `C` `C++` `HTTP` | [42-cursus](https://github.com/0xakhii/42-cursus) · [webserv](https://github.com/simoo10/webserv) |
 
 ---
 
-### `SPECIFICATION`
+### `ARSENAL`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg">
-  <img alt="Tooling and Environment Specification" src="./assets/spec-dark.svg" width="100%">
+  <img alt="Arsenal and Runtime Specification synced with ojamal.tech" src="./assets/spec-dark.svg" width="100%">
 </picture>
 
 <!--
@@ -65,5 +80,5 @@ Run `.github/workflows/telemetry.yml` once, then uncomment this block:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-  <img alt="0xakhii — Omar Jamal — 1337 Ben Guerir / 42 Network" src="./assets/footer-dark.svg" width="100%">
+  <img alt="0xakhii — Omar Jamal — Marrakech, MA — 1337 / 42 Network" src="./assets/footer-dark.svg" width="100%">
 </picture>

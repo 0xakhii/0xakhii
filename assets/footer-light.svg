@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 68" width="880" height="68" role="img" aria-label="Colophon: 0xakhii, Omar Jamal, 1337 Ben Guerir, 42 Network">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 68" width="880" height="68" role="img" aria-label="Colophon: 0xakhii, Omar Jamal, Marrakech MA, 1337 / 42 Network">
   <title>Colophon — 0xakhii</title>
   <rect width="880" height="68" fill="#ffffff"/>
 
-  <!-- Top rule with calibration ticks -->
   <line x1="24" y1="10" x2="856" y2="10" stroke="#b2becb" stroke-width="1"/>
   <line x1="40.0" y1="10" x2="40.0" y2="16" stroke="#b2becb" stroke-width="1"/>
   <line x1="56.0" y1="10" x2="56.0" y2="13" stroke="#d6dde5" stroke-width="1"/>
@@ -56,21 +55,18 @@
   <line x1="824.0" y1="10" x2="824.0" y2="13" stroke="#d6dde5" stroke-width="1"/>
   <line x1="840.0" y1="10" x2="840.0" y2="13" stroke="#d6dde5" stroke-width="1"/>
 
-  <!-- Corner accents -->
   <rect x="24" y="8.5" width="3" height="3" fill="#09717c"/>
   <rect x="853" y="8.5" width="3" height="3" fill="#09717c"/>
 
-  <!-- Colophon metadata -->
   <text x="38" y="42" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Liberation Mono', 'Consolas', monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#14191f">0xakhii</text>
   <text x="102" y="42" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Liberation Mono', 'Consolas', monospace" font-size="10" letter-spacing="1.0" fill="#66707a">·  OMAR JAMAL</text>
 
-  <!-- Center EOF badge -->
   <line x1="364" y1="38.5" x2="412" y2="38.5" stroke="#d6dde5" stroke-width="1"/>
   <rect x="420" y="30" width="40" height="17" rx="1.5" fill="none" stroke="#b2becb" stroke-width="1"/>
   <text x="440" y="41.8" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Liberation Mono', 'Consolas', monospace" font-size="9.2" font-weight="600" letter-spacing="1.4" fill="#09717c">EOF</text>
   <line x1="468" y1="38.5" x2="516" y2="38.5" stroke="#d6dde5" stroke-width="1"/>
 
-  <text x="842" y="42" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Liberation Mono', 'Consolas', monospace" font-size="10" letter-spacing="1.0" fill="#66707a">1337 BEN GUERIR · 42 NETWORK</text>
+  <text x="842" y="42" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Liberation Mono', 'Consolas', monospace" font-size="10" letter-spacing="1.0" fill="#66707a">MARRAKECH, MA · 1337 / 42 NETWORK</text>
 
   <line x1="24" y1="56" x2="856" y2="56" stroke="#d6dde5" stroke-width="1"/>
 </svg>
