@@ -1,166 +1,69 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:05070d,60:0b1220,100:05070d&height=260&section=header&text=OMAR%20JAMAL&fontColor=56D4DD&fontSize=62&fontAlignY=36&fontAlign=50&desc=SYSTEMS%20ENGINEER%20-%2042%20NETWORK%20-%201337%20STUDENT&descSize=15&descAlignY=56&descAlign=50&animation=twinkling&stroke=56D4DD&strokeWidth=1" width="100%" alt="Omar Jamal"/>
-
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=16&pause=1400&color=56D4DD&center=true&vCenter=true&width=680&height=35&lines=full-stack+%2B+systems+engineer;42+Network+%2F+1337+student;building+things+that+survive+contact+with+prod." alt="tagline"/>
-
-<br>
-
-<a href="https://github.com/0xakhii"><img src="https://img.shields.io/badge/GITHUB-0xakhii-05070d?style=flat-square&logo=github&logoColor=56D4DD"/></a>&nbsp;
-<a href="https://ojamal.tech"><img src="https://img.shields.io/badge/WEBSITE-ojamal.tech-05070d?style=flat-square&logo=googlechrome&logoColor=56D4DD"/></a>&nbsp;
-<a href="https://x.com/0xakhiii"><img src="https://img.shields.io/badge/X-0xakhiii-05070d?style=flat-square&logo=x&logoColor=56D4DD"/></a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=0xakhii&style=flat-square&color=56D4DD&label=PROFILE+VIEWS"/>
-
-</div>
-
-<br>
-
-## `~/identity`
-
-```text
-┌──(omar㉿mission-control)-[~]
-└─$ ./init --profile
-
-  callsign      : omar jamal
-  station       : ben guerir, morocco — 1337 / 42 network
-  daily driver  : arch linux (btw)
-  class         : full-stack + systems engineering
-  objective     : ship code that survives contact with prod
-```
-
-<br>
-
-## `~/loadout`
-
-<div align="center">
-
-**CORE**
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash,html,css,sass&theme=dark&perline=7"/>
-
-**INFRA**
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,git,github,vim,vscode&theme=dark&perline=7"/>
-
-**PLATFORM**
-<img src="https://skillicons.dev/icons?i=ubuntu,debian,arch,windows,cmake&theme=dark&perline=6"/>
-
-</div>
-
-<br>
-
-## `~/mission-log`
-
-<table>
-<tr>
-<td width="50%">
-
-### ft_irc
-**C++ · Networking · Sockets**
-
-An IRC server built from scratch — TCP networking, protocol handling, and client management.
-
-<a href="https://github.com/0xakhii/ft_irc"><img src="https://img.shields.io/badge/VIEW_PROJECT-56D4DD?style=flat-square&logo=github&logoColor=05070d"/></a>
-
-</td>
-<td width="50%">
-
-### minishell
-**C · Unix · Shell**
-
-A Bash-like shell built from scratch — processes, pipes, redirections, signals, environment variables.
-
-<a href="https://github.com/0xakhii/minishell"><img src="https://img.shields.io/badge/VIEW_PROJECT-56D4DD?style=flat-square&logo=github&logoColor=05070d"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Inception
-**Docker · Infrastructure**
-
-Containerized infrastructure end to end.
-
-> One container is not enough. We need to go deeper.
-
-<a href="https://github.com/0xakhii/Inception"><img src="https://img.shields.io/badge/VIEW_PROJECT-56D4DD?style=flat-square&logo=github&logoColor=05070d"/></a>
-
-</td>
-<td width="50%">
-
-### ft_services
-**Docker · Kubernetes**
-
-A containerized application deployed and orchestrated on Kubernetes.
-
-<a href="https://github.com/0xakhii/ft_services"><img src="https://img.shields.io/badge/VIEW_PROJECT-56D4DD?style=flat-square&logo=github&logoColor=05070d"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### webserv
-**C++ · HTTP**
-
-An HTTP server implementation — server architecture and protocol fundamentals from the socket up.
-
-<a href="https://github.com/simoo10/webserv"><img src="https://img.shields.io/badge/VIEW_PROJECT-56D4DD?style=flat-square&logo=github&logoColor=05070d"/></a>
-
-</td>
-<td width="50%">
-
-### 42-cursus
-**C · C++ · Unix**
-
-The full 1337 / 42 curriculum — every project along the way.
-
-<a href="https://github.com/0xakhii/42-cursus"><img src="https://img.shields.io/badge/VIEW_PROJECT-56D4DD?style=flat-square&logo=github&logoColor=05070d"/></a>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## `~/telemetry`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=0xakhii&show_icons=true&hide_border=true&bg_color=0d1117&title_color=56D4DD&icon_color=56D4DD&text_color=c9d1d9&ring_color=56D4DD&include_all_commits=true" height="175"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xakhii&layout=compact&hide_border=true&bg_color=0d1117&title_color=56D4DD&text_color=c9d1d9&langs_count=8" height="175"/>
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=0xakhii&theme=dark&hide_border=true&background=0D1117&ring=56D4DD&fire=FFB454&currStreakLabel=56D4DD" width="68%"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xakhii&bg_color=0d1117&color=56D4DD&line=FFB454&point=ffffff&area=true&hide_border=true" width="94%"/>
-
-</div>
-
-<br>
-
-## `~/status`
-
-```text
-  [ loading ]   c++ · networking · docker / kubernetes · linux internals
-  [ in orbit ]  systems & infra projects · 1337 / 42 cursus
-```
-
-<br>
-
-## `~/transmit`
-
-<div align="center">
-
-**`$ echo "transmission received — thanks for stopping by"`**
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:05070d,60:0b1220,100:05070d&height=110&section=footer&stroke=56D4DD&strokeWidth=1" width="100%"/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg">
+  <img alt="Omar Jamal — Systems and Full-Stack Engineer, 1337 / 42 Network" src="./assets/masthead-dark.svg" width="100%">
+</picture>
+
+<p align="center">
+  <a href="https://ojamal.tech"><code>ojamal.tech</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/0xakhii"><code>github.com/0xakhii</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/0xakhiii"><code>x.com/0xakhiii</code></a>
+</p>
+
+---
+
+### `SYNOPSIS`
+
+Full-stack and systems engineer studying at **1337 / 42 Network** in Ben Guerir, Morocco. I work from POSIX processes and raw TCP sockets up through HTTP servers, containers, and Kubernetes — writing software built to hold up outside a lab.
+
+Currently focused on **C++**, **networking**, **Docker / Kubernetes**, and **Linux internals**. Daily environment: **Arch Linux**.
+
+---
+
+### `ARCHITECTURE`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Vertical Systems Stack: ft_services, Inception, webserv, ft_irc, minishell, 42-cursus" src="./assets/stack-dark.svg" width="100%">
+</picture>
+
+| Layer | Project | Stack | Notes |
+| :--- | :--- | :--- | :--- |
+| `L4` | [**`ft_services`**](https://github.com/0xakhii/ft_services) | `Docker` `Kubernetes` | Containerized application deployed and orchestrated on Kubernetes. |
+| `L3` | [**`Inception`**](https://github.com/0xakhii/Inception) | `Docker` `Infra` | Multi-container infrastructure isolated end to end. |
+| `L2` | [**`webserv`**](https://github.com/simoo10/webserv) | `C++` `HTTP` | HTTP server architecture built from the socket up. |
+| `L1` | [**`ft_irc`**](https://github.com/0xakhii/ft_irc) | `C++` `Sockets` | IRC server from scratch — TCP networking, protocol framing, client state. |
+| `L0` | [**`minishell`**](https://github.com/0xakhii/minishell) | `C` `Unix` | Bash-like shell — processes, pipes, redirections, signals, environment. |
+| `BASE` | [**`42-cursus`**](https://github.com/0xakhii/42-cursus) | `C` `C++` `Unix` | Full 1337 / 42 curriculum underpinning every layer above. |
+
+---
+
+### `SPECIFICATION`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg">
+  <img alt="Tooling and Environment Specification" src="./assets/spec-dark.svg" width="100%">
+</picture>
+
+<!--
+### `TELEMETRY`
+
+Optional self-hosted GitHub activity plate (zero third-party services).
+Run `.github/workflows/telemetry.yml` once, then uncomment this block:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+  <img alt="Live GitHub Activity Telemetry" src="./assets/telemetry-dark.svg" width="100%">
+</picture>
+-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="0xakhii — Omar Jamal — 1337 Ben Guerir / 42 Network" src="./assets/footer-dark.svg" width="100%">
+</picture>
